@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pdf
+output_chapters/
+pcie_chapters/
+.DS_Store
